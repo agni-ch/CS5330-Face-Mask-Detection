@@ -13,7 +13,7 @@ h5py==3.13.0
 idna==3.10
 imutils==0.5.4
 joblib==1.4.2
-keras==3.9.2
+keras==3.13.2
 kiwisolver==1.4.8
 libclang==18.1.1
 Markdown==3.8
